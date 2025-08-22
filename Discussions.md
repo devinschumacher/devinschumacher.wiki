@@ -1,4 +1,4 @@
-# Level 1: Discussions level
+# Level 1: Discussions
 
 > These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
 
@@ -6,14 +6,14 @@
 - https://github.com/orgs/boxingundefeated/discussions
 - https://github.com/orgs/daftfm/discussions
 
-## Level 2: Cat level
+## Level 2: Categories
 
 > These can be done with naked links because the URLs add keyword relevance if created correctly
 
 - https://github.com/orgs/boxingundefeated/discussions/categories/general
 - https://github.com/orgs/daftfm/discussions/categories/gear
 
-### Level 3: Post level
+### Level 3: Posts
 
 > These are best done with anchor text bc the URLs add keyword relevance
 
