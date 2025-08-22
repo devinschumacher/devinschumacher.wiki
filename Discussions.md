@@ -11,7 +11,7 @@
 > These can be done with naked links because the URLs add keyword relevance if created correctly
 
 - https://github.com/orgs/boxingundefeated/discussions/categories/general
-https://github.com/orgs/daftfm/discussions/categories/gear
+- https://github.com/orgs/daftfm/discussions/categories/gear
 
 ### Level 3: Post level
 
