@@ -16,9 +16,3 @@
 - [Daft FM](https://github.com/daftfm)
 - [Shadcnblocks](https://github.com/shadcnblockscom)
 - [Merchant Alternatives](https://github.com/merchantalternatives)
-
-
-
-<details>
-  <summary> △ ▽ △</summary>
-</details>
