@@ -9,6 +9,15 @@
 
 ---
 
+- [Discussions](https://github.com/devinschumacher/devinschumacher/wiki/Discussions)
 - [Organizations](https://github.com/devinschumacher/devinschumacher/wiki/Organizations)
 - [Contributors](https://github.com/devinschumacher/devinschumacher/wiki/Contributors)
 - [Gists](https://github.com/devinschumacher/devinschumacher/wiki/Gists)
+- [Readmes](https://github.com/devinschumacher/devinschumacher/wiki/Readmes)
+- [Releases](https://github.com/devinschumacher/devinschumacher/wiki/Releases)
+- [Wikis](https://github.com/devinschumacher/devinschumacher/wiki/Wikis)
+- [Repositories](https://github.com/devinschumacher/devinschumacher/wiki/Repositories)
+- [COCs]()
+- [Contributing]()
+- [Licenses]()
+- [Security]()
