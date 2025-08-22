@@ -15,6 +15,6 @@
 
 ### Level 3: Posts
 
-> These are best done with anchor text bc the URLs add keyword relevance
+> These should be done with anchor text bc the URLs don't add keyword relevance
 
 - [Ring Announcers: The Best Boxing Ring Announcers of All Time](https://github.com/orgs/boxingundefeated/discussions/1)
