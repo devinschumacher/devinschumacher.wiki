@@ -1,24 +1,12 @@
-# TOC
+# Table of Contents
+
+- [devinschumacher](https://github.com/devinschumacher/devinschumacher)
+- [README](https://github.com/devinschumacher/devinschumacher/blob/main/README.md)
+- [COC](https://github.com/devinschumacher/devinschumacher/tree/main?tab=coc-ov-file)
+- [CONTRIBUTING](https://github.com/devinschumacher/devinschumacher/tree/main?tab=contributing-ov-file)
+- [LICENSE](https://github.com/devinschumacher/devinschumacher/tree/main?tab=License-1-ov-file)
+- [SECURITY](https://github.com/devinschumacher/devinschumacher/tree/main?tab=security-ov-file)
+
 
 - [Github Organizations](https://github.com/devinschumacher/devinschumacher/wiki/Organizations)
-
-<details>
-  <summary> △ ▽ △ ▽ △ ▽ △ ▽ △ ▽ △ ▽</summary>
-
-- [SERP](https://github.com/serpcompany)
-- [SERP AI](https://github.com/serp-ai)
-- [SERP University](https://github.com/serpuniversity)
-- [SERP Downloaders](https://github.com/serpdownloaders)
-- [SERP Tools](https://github.com/serptools)
-- [SERP Templates](https://github.com/serp-templates)
-- [SERP Apps](https://github.com/serpapps)
-- [SERP Best](https://github.com/serpbest)
-- [SERP Games](https://github.com/games)
-- [SERPXXX](https://github.com/serpxxx)
-- [Devin Schumacher](https://github.com/devinschumacher)
-- [University of Guns](https://github.com/universityofguns)
-- [Boxing Undefeated](https://github.com/boxingundefeated)
-- [Daft FM](https://github.com/daftfm)
-- [Shadcnblocks](https://github.com/shadcnblockscom)
-
-</details>
+- [Github Contributors](https://github.com/devinschumacher/devinschumacher/wiki/Contributors)
