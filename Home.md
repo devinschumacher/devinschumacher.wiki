@@ -7,9 +7,8 @@
 - [LICENSE](https://github.com/devinschumacher/devinschumacher/tree/main?tab=License-1-ov-file)
 - [SECURITY](https://github.com/devinschumacher/devinschumacher/tree/main?tab=security-ov-file)
 
+---
 
-***
-
-
-- [Github Organizations](https://github.com/devinschumacher/devinschumacher/wiki/Organizations)
-- [Github Contributors](https://github.com/devinschumacher/devinschumacher/wiki/Contributors)
+- [Organizations](https://github.com/devinschumacher/devinschumacher/wiki/Organizations)
+- [Contributors](https://github.com/devinschumacher/devinschumacher/wiki/Contributors)
+- [Gists](https://github.com/devinschumacher/devinschumacher/wiki/Gists)
