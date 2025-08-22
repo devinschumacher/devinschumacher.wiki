@@ -1,5 +1,7 @@
 # Level 1: Discussions level
 
+> These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
+
 - https://github.com/orgs/serpapps/discussions
 - https://github.com/orgs/boxingundefeated/discussions
 - https://github.com/orgs/daftfm/discussions
