@@ -13,8 +13,6 @@
 - [SERP Wiki](https://github.com/serpwiki)
 - [SERPXXX](https://github.com/serpxxx)
 
----
-
 # other orgs
 
 - [Boxing Undefeated](https://github.com/boxingundefeated)
