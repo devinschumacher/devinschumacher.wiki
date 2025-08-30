@@ -1,18 +1,26 @@
-# Level 1: Gist repos
+# Gist repos
+
+## people
 
 - https://github.com/devinschumacher/gists
+- https://github.com/mdsbest/gists
+- https://github.com/daftschu/gists
+
+## orgs
+
 - https://github.com/serpcompany/gists
 - https://github.com/serpapps/gists
 - https://github.com/serptools/gists
 - https://github.com/serpgames/gists
 - https://github.com/boxingundefeated/gists
 
-## Level 2: Gist people
+# Gist profiles
 
 > These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
 
 - https://gist.github.com/devinschumacher
 - https://gist.github.com/mdsbest
+- https://github.com/devinschumacher/gists
 - https://gist.github.com/serp-y
 - https://gist.github.com/mrserpdownloader
 - https://gist.github.com/templatethemes
