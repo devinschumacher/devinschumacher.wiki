@@ -22,7 +22,6 @@
 - https://gist.github.com/mdsbest
 - https://github.com/devinschumacher/gists
 - https://gist.github.com/serp-y
-- https://gist.github.com/mrserpdownloader
 - https://gist.github.com/templatethemes
 - https://gist.github.com/professor-serp
 - https://gist.github.com/serpgamedeveloper
