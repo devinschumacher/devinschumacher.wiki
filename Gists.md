@@ -1,18 +1,13 @@
 # Gist repos
 
-## people
-
-- https://github.com/devinschumacher/gists
-- https://github.com/mdsbest/gists
-- https://github.com/daftschu/gists
-
 ## orgs
 
-- https://github.com/serpcompany/gists
-- https://github.com/serpapps/gists
-- https://github.com/serptools/gists
-- https://github.com/serpgames/gists
-- https://github.com/boxingundefeated/gists
+- [serpcompany](https://github.com/serpcompany/gists)
+- [serp apps](https://github.com/serpapps/gists)
+- [serp downloaders](https://github.com/serpdownloaders/gists)
+- [serp tools](https://github.com/serptools/gists)
+- [serp games](https://github.com/serpgames/gists)
+- b[oxing undefeated](https://github.com/boxingundefeated/gists)
 
 # Gist profiles
 
