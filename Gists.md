@@ -18,10 +18,7 @@
 
 > These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
 
-- https://gist.github.com/devinschumacher
-- https://gist.github.com/mdsbest
-- https://github.com/devinschumacher/gists
-- https://gist.github.com/serp-y
+- https://gist.github.com/devinschumacher | [devin gists](https://github.com/devinschumacher/gists)
 - https://gist.github.com/templatethemes
 - https://gist.github.com/professor-serp
 - https://gist.github.com/serpgamedeveloper
