@@ -22,7 +22,7 @@ Link to gist posts that are link hubs (collections of gists)
 
 > These can be done with naked links because the URLs add keyword relevance if created correctly
 
-- https://gist.github.com/mdsbest/771b6e1c414be07cebec53084764b908
+- https://gist.github.com/devinschumacher/a035d81698e75beae957992217739569
 
 
 # gist posts
