@@ -15,6 +15,7 @@
 - https://gist.github.com/templatethemes
 - https://gist.github.com/professor-serp
 - https://gist.github.com/serpgamedeveloper
+- https://gist.github.com/serp-y
 
 # gist post hubs
 
