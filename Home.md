@@ -25,7 +25,3 @@
 - [Contributing](https://github.com/devinschumacher/devinschumacher/wiki/Contributing)
 - [Licenses](https://github.com/devinschumacher/devinschumacher/wiki/Licenses)
 - [Security](https://github.com/devinschumacher/devinschumacher/wiki/Security)
-
----
-
-- [gists](https://github.com/devinschumacher/devinschumacher/wiki/Gists) 
