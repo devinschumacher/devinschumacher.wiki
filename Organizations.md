@@ -1,4 +1,6 @@
-# serp orgs
+# SERP
+
+<details>
 
 - [SERP](https://github.com/serpcompany)
 - [SERP AI](https://github.com/serp-ai)
@@ -13,7 +15,11 @@
 - [SERP Wiki](https://github.com/serpwiki)
 - [SERPXXX](https://github.com/serpxxx)
 
-# other orgs
+</details>
+
+# other
+
+<details>
 
 - [How to Download Videos](https://github.com/howtodownloadvideos)
 - [Bulk Download Media](https://github.com/bulkdownloadvideosimages)
@@ -22,3 +28,5 @@
 - [Daft FM](https://github.com/daftfm)
 - [Shadcnblocks](https://github.com/shadcnblockscom)
 - [University of Guns](https://github.com/universityofguns)
+
+</details>
