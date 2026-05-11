@@ -1,5 +1,7 @@
 # ORG GIST COLLECTIONS
 
+<details>
+
 - [serpcompany](https://github.com/serpcompany/gists)
 - [serp apps](https://github.com/serpapps/gists)
 - [serp downloaders](https://github.com/serpdownloaders/gists)
@@ -7,10 +9,13 @@
 - [serp games](https://github.com/serpgames/gists)
 - [boxing undefeated](https://github.com/boxingundefeated/gists)
 
+</details>
 
 # GIST PROFILES
 
 > These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
+
+<details>
 
 - [@devinschumacher](https://github.com/devinschumacher) | [gists](https://gist.github.com/devinschumacher) | [starred](https://gist.github.com/devinschumacher/starred) | [forked](https://gist.github.com/devinschumacher/forked)
 - [@dvnschmchr](https://github.com/dvnschmchr) | [gists](https://gist.github.com/dvnschmchr) | [starred](https://gist.github.com/dvnschmchr/starred) | [forked](https://gist.github.com/dvnschmchr/forked)
@@ -24,19 +29,25 @@
 - [@bestsoftwaretopappreviews22](https://github.com/bestsoftwaretopappreviews22) | [gists](https://gist.github.com/bestsoftwaretopappreviews22) | [starred](https://gist.github.com/bestsoftwaretopappreviews22/starred) | [forked](https://gist.github.com/bestsoftwaretopappreviews22/forked)
 - [@bestcodereviews](https://github.com/bestcodereviews) | [gists](https://gist.github.com/bestcodereviews) | [starred](https://gist.github.com/bestcodereviews/starred) | [forked](https://gist.github.com/bestcodereviews/forked)
 
+</details>
 
 # GIST POST HUBS
 
 Link to gist posts that are link hubs (collections of gists)
 
-> These can be done with naked links because the URLs add keyword relevance if created correctly
+> These can be done with naked links bc we arent trying to rank them
+
+<details>
 
 - https://gist.github.com/devinschumacher/a035d81698e75beae957992217739569
 
+</details>
 
 # GIST POSTS
 
 > These should be done with anchor text bc the URLs don't add keyword relevance
+
+<details>
 
 - [123movies Downloader](https://gist.github.com/devinschumacher/00b75e527933cf7dadd045b837097680)
 - [Youtube Downloader](https://gist.github.com/devinschumacher/7d1d8d644a765f3b854e544de4bb2d0d)
@@ -78,3 +89,4 @@ Link to gist posts that are link hubs (collections of gists)
 - [The Best Link Building Services & Agencies](https://gist.github.com/devinschumacher/fa8b3f78de4499f9dd789d466fe0a693)
 - [The Best Haro Link Building Services & Agencies](https://gist.github.com/devinschumacher/b89c29b8a7f8c9007cd7e08c7ce920b8)
 
+</details>
