@@ -1,23 +1,31 @@
-# orgs
+# ORG GIST COLLECTIONS
 
 - [serpcompany](https://github.com/serpcompany/gists)
 - [serp apps](https://github.com/serpapps/gists)
 - [serp downloaders](https://github.com/serpdownloaders/gists)
 - [serp tools](https://github.com/serptools/gists)
 - [serp games](https://github.com/serpgames/gists)
-- b[oxing undefeated](https://github.com/boxingundefeated/gists)
+- [boxing undefeated](https://github.com/boxingundefeated/gists)
 
-# gist profiles
+
+# GIST PROFILES
 
 > These can be done with naked links because they are top level link hubs and we aren't really trying to rank them anyways with this tier
 
-- https://gist.github.com/devinschumacher | [devin gists](https://github.com/devinschumacher/gists)
-- https://gist.github.com/templatethemes
-- https://gist.github.com/professor-serp
-- https://gist.github.com/serpgamedeveloper
-- https://gist.github.com/serp-y
+- [@devinschumacher](https://github.com/devinschumacher) | [gists](https://gist.github.com/devinschumacher) | [starred](https://gist.github.com/devinschumacher/starred) | [forked](https://gist.github.com/devinschumacher/forked)
+- [@dvnschmchr](https://github.com/dvnschmchr) | [gists](https://gist.github.com/dvnschmchr) | [starred](https://gist.github.com/dvnschmchr/starred) | [forked](https://gist.github.com/dvnschmchr/forked)
+- [@serp-y](https://github.com/serp-y) | [gists](https://gist.github.com/serp-y) | [starred](https://gist.github.com/serp-y/starred) | [forked](https://gist.github.com/serp-y/forked)
+- [@howtodownloadvideosagent](https://github.com/howtodownloadvideosagent) | [gists](https://gist.github.com/howtodownloadvideosagent) | [starred](https://gist.github.com/howtodownloadvideosagent/starred) | [forked](https://gist.github.com/howtodownloadvideosagent/forked)
+- [@templatethemes](https://github.com/templatethemes) | [gists](https://gist.github.com/templatethemes) | [starred](https://gist.github.com/templatethemes/starred) | [forked](https://gist.github.com/templatethemes/forked)
+- [@professor-serp](https://github.com/professor-serp) | [gists](https://gist.github.com/professor-serp) | [starred](https://gist.github.com/professor-serp/starred) | [forked](https://gist.github.com/professor-serp/forked)
+- [@serpgamedeveloper](https://github.com/serpgamedeveloper) | [gists](https://gist.github.com/serpgamedeveloper) | [starred](https://gist.github.com/serpgamedeveloper/starred) | [forked](https://gist.github.com/serpgamedeveloper/forked)
+- [@mrmerchantaccountman](https://github.com/mrmerchantaccountman) | [gists](https://gist.github.com/mrmerchantaccountman) | [starred](https://gist.github.com/mrmerchantaccountman/starred) | [forked](https://gist.github.com/mrmerchantaccountman/forked)
+- [@janeknowsbest77](https://github.com/janeknowsbest77) | [gists](https://gist.github.com/janeknowsbest77) | [starred](https://gist.github.com/janeknowsbest77/starred) | [forked](https://gist.github.com/janeknowsbest77/forked)
+- [@bestsoftwaretopappreviews22](https://github.com/bestsoftwaretopappreviews22) | [gists](https://gist.github.com/bestsoftwaretopappreviews22) | [starred](https://gist.github.com/bestsoftwaretopappreviews22/starred) | [forked](https://gist.github.com/bestsoftwaretopappreviews22/forked)
+- [@bestcodereviews](https://github.com/bestcodereviews) | [gists](https://gist.github.com/bestcodereviews) | [starred](https://gist.github.com/bestcodereviews/starred) | [forked](https://gist.github.com/bestcodereviews/forked)
 
-# gist post hubs
+
+# GIST POST HUBS
 
 Link to gist posts that are link hubs (collections of gists)
 
@@ -26,7 +34,7 @@ Link to gist posts that are link hubs (collections of gists)
 - https://gist.github.com/devinschumacher/a035d81698e75beae957992217739569
 
 
-# gist posts
+# GIST POSTS
 
 > These should be done with anchor text bc the URLs don't add keyword relevance
 
