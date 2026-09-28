@@ -4,9 +4,6 @@
 
 - [serpcompany](https://github.com/serpcompany/gists)
 - [serp apps](https://github.com/serpapps/gists)
-- [serp downloaders](https://github.com/serpdownloaders/gists)
-- [serp tools](https://github.com/serptools/gists)
-- [serp games](https://github.com/serpgames/gists)
 - [boxing undefeated](https://github.com/boxingundefeated/gists)
 
 </details>
